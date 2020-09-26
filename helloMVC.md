@@ -2,16 +2,16 @@ Welcome to the helloMVC wiki!
 
 # 과제1 : MVC 패턴을 이용한 회원가입과 로그인 기능 구현하기
 
-**## java Resource**
+## java Resource
 
 ### controller
 
-1. Dologin.java
+1. Dologin.java<br>
 아이디와 패스워드를 post 방식으로 값을 입력받아 함수를 통해 로그인 성공유무를 판단하고, 
 성공했을 시 page ="/view/loginSuccess.jsp"; 페이지로 이동
 실패했을 시 page ="/view/loginFail.jsp"; 페이지로 이동
 
-2.Home.java
+2.Home.java<br>
 원하는 action 값을 받아 hello.jsp, loginForm.jsp, registerForm.jsp 중 하나로 페이지 이동
 
 3.DoRegister.java
